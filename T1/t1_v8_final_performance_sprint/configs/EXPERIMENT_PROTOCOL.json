@@ -1,0 +1,85 @@
+{
+  "version": "V8.1",
+  "freeze_UTC": "2026-11-20T16:13:29.498998+00:00",
+  "authorization": "User MASTER PROMPT V8 explicitly authorizes local fitting/generation/scoring and authorized official10.5; overrides obsolete Oct23 AGENTS timing/compute/data limitations. No hidden12.5 or officialcalls.",
+  "hypotheses": [
+    "D3 may enhance strongest emission beyond FULL",
+    "H3 exact-algorithm transfer must not borrow future covariance",
+    "D3 includes variance, covariance and closure-induced mean shift"
+  ],
+  "H2_factorial": [
+    "FULL",
+    "TOPK",
+    "TRI3",
+    "ALPHA",
+    "FULL_D3",
+    "TOPK_D3",
+    "TRI3_D3",
+    "ALPHA_D3"
+  ],
+  "historical": [
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "score_seeds": [
+    0,
+    1,
+    2
+  ],
+  "splits": [
+    "S1",
+    "S2"
+  ],
+  "donor_seeds": [
+    0
+  ],
+  "robustness": "Expand seeds1,2 only if a matched new combination gains all four means",
+  "parameters": {
+    "features": 2000,
+    "rank": 8,
+    "per_state": 128,
+    "shrink": 64,
+    "strength": 0.5,
+    "sd_bounds": [
+      0.8,
+      1.25
+    ],
+    "cov_eigen_bounds": [
+      0.67,
+      1.5
+    ],
+    "fit_seed": 1729,
+    "zero_drift": true
+  },
+  "H3_missing_past": "Exact V7 algorithm pastNone=>neutral; execute and report NO_TEMPORAL_SUPPORT. Do not invent external cross-study covariance bridge.",
+  "H4": "Generate EXPLORATORY based on positive H2 signal even if H3 neutral; freeze prior to H4 outputs; no target evaluation. B1_D3 only if H3 improves strongest baseline.",
+  "ablation": [
+    "FULL_D3",
+    "FULL_NO_COV",
+    "FULL_D3_MEAN_CONTROL"
+  ],
+  "mean_control": {
+    "iterations": 32,
+    "damping": 0.5,
+    "mask": "sourcepositive selectedgenes",
+    "constraint": "reduce state-wise logpseudobulk shift while restoring source selected-panel linear mass per cell",
+    "claim": "approximate projection; report achieved mean/cov distortion"
+  },
+  "selection": "Strict Pareto mean + no sign-reversal technical cells; no weighted tradeoff promotion. All full raw values and worst cells reported.",
+  "stop": "No grids, no newarchitectures or downloads; no old531 recompute",
+  "resources": {
+    "BLAS_threads": 1,
+    "numerical_workers": 1,
+    "address_GiB": 24,
+    "RSS_GiB": 42,
+    "disk_free_GiB": 10
+  },
+  "input_SHA": {
+    "t1_v7_full_forward_breakthrough/MASTER_REPORT_V7.md": "5fff19f09b0c0d2d5db7d529062516e48a9d9e0d0bc898b96e3adbbf61232209",
+    "t1_v7_full_forward_breakthrough/evidence/REAL_FOUR_METRIC_RECEIPTS.csv": "6c49f69a077d7c2c662567f94fbdc6625eb5125f66d5e0a9f1a000ac0a453a93",
+    "t1_v7_full_forward_breakthrough/evidence/D3_TECHNICAL_STABILITY.csv": "84228e56a755ca225635e0c94f17a1c5b5a86d753bde18cfd084a7bcd2d8f15e",
+    "t1_v7_full_forward_breakthrough/src/distribution/transport.py": "e5b253e7712edb48e8bece3516327e2faa14c4bd44b2a41e177d0421e08d1628",
+    "t1_failure_root_cause_audit/predictions/E12_5_research/10.5_to_12.5/A_FROZEN_FULL/RESEARCH_ONLY_A_FROZEN_FULL.h5ad": "e2b687f202a279465930d4c0ffd774468792b75bcbc06dee090f68944c7e9411"
+  }
+}

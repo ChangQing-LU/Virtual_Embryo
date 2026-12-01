@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-20T16:08:31.997709+00:00",
+  "deadline_claimed_by_user": "2026-11-25 23:59 AoE",
+  "deadline_utc": "2026-11-26T11:59:59+00:00",
+  "deadline_Asia_Shanghai": "2026-11-26T19:59:59+08:00",
+  "research_stop_utc": "2026-11-25T11:59:59+00:00",
+  "seconds_remaining_at_start": 503487.002291,
+  "stage_budgets_minutes": {
+    "A": 30,
+    "B": 60,
+    "C": 120,
+    "D": 60
+  },
+  "max_routes": 1,
+  "seeds": [
+    3281811,
+    3281812
+  ],
+  "no_competition_API": true,
+  "no_upload": true,
+  "no_opt_in": true,
+  "no_B1_mutation": true,
+  "no_K562_expansion": true,
+  "shared_read_only": true
+}

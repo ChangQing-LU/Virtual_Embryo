@@ -1,0 +1,22 @@
+{
+  "task": "T2",
+  "mode": "interp",
+  "panel": "official/T2__heart__val_interp.genes.txt",
+  "target_time": 8.5,
+  "name": "heart_interp",
+  "times": [
+    8.25,
+    8.75
+  ],
+  "inputs": {
+    "s0": {
+      "file": "official/E8.25_late.h5ad",
+      "origin": "official"
+    },
+    "s1": {
+      "file": "official/E8.75.h5ad",
+      "origin": "official"
+    }
+  },
+  "o037_run": "/home/share/huadjyin/home/c-zhaochenyu/result/T2/ztk/runs/t2_matched_20261103_2255/generation/heart_short"
+}

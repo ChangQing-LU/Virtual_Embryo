@@ -1,0 +1,74 @@
+{
+  "created_actual": "2026-11-20T13:39:32.263685+08:00",
+  "tier": "TIER1_EXPLORATORY_NOT_PROMOTION",
+  "historical_windows": {
+    "H1": [
+      8.5,
+      9.5
+    ],
+    "H2": [
+      9.5,
+      10.5
+    ],
+    "H3": [
+      8.5,
+      10.5
+    ]
+  },
+  "initial_units": {
+    "donor_seeds": [
+      0
+    ],
+    "splits": [
+      "S1",
+      "S2"
+    ],
+    "eval_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "size_sweep": {
+    "window": "H2",
+    "sizes": [
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000,
+      5118
+    ],
+    "selector": "fixed source-only weight ranking at capacity-rounded frozen FULL state mass;3000TOPK is separate from frozenFULL",
+    "splits": [
+      "S1"
+    ],
+    "eval_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "evaluations": "rawDES,DCS,MMD2,CSS,5MMDscales; no serverheadline",
+  "baselines": [
+    "frozen_FULL_corresponding_cutoff",
+    "TOPK_W_existing",
+    "TRI3_existing",
+    "H2_ALPHA_L1_existing"
+  ],
+  "controls": [
+    "shuffled temporal/program relation",
+    "same source and quota selection control"
+  ],
+  "candidate_freezing": "predictor/cell rows sealed with SHA before evaluator read; packets never overwritten",
+  "selection_rule": "Report full Pareto and worstseed; do not chooseTier2 on cell-split alone",
+  "tier2": "requires genuine study/donor independent validation + fourmetric robustness; no weakening",
+  "artifact_gate": "HistoricalH5AD only after complete4metrics,validity,noncatastrophicdiagnostic and scientificallydistinct realization; maxfew",
+  "tier3": "No official calls, no hiddenE12.5,no formalcandidatewithout independentproof",
+  "new_info_realization": "source-only withinstate exp tilt at fixed strength .15 standardized gene alignment; preservefinequota; compare TOPK and shuffleddirection; alternative distribution calibrations fromD",
+  "input_rule": "Only official<=origin;external<=9.5 or>13.5 hashadmitted; no targetderivedtrainingfeatures"
+}

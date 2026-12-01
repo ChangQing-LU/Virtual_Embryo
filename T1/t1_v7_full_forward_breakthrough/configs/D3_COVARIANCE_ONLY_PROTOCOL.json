@@ -1,0 +1,25 @@
+{
+  "status": "FROZEN_BEFORE_D3_EVALUATION",
+  "iteration": 2,
+  "window": "H2",
+  "hypothesis": "Lagged mean drift may damage signed DE even when covariance transport helps distribution shape",
+  "fit": "Reuse untouched H2_FULL_SOURCE_FIT; do not refit or change regularization",
+  "one_change": "Every conditional group drift vector set to exact zero",
+  "unchanged": [
+    "features",
+    "rank8 basis",
+    "variance ratios",
+    "SPD transport",
+    "fine-state quota",
+    "source anchors",
+    "seed",
+    "CP10K and zero-support projection"
+  ],
+  "controls": [
+    "FROZEN_FULL",
+    "H2_D1_DIAGONAL",
+    "H2_D2_LOWRANK"
+  ],
+  "target_reads_in_generation": false,
+  "promotion": "development counterfactual only; independent study/cross-window evidence still required"
+}

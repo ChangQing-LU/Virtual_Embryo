@@ -1,0 +1,66 @@
+class ResearchScorer:
+    def __init__(self, stats, window):
+        self.window = window
+        self.stats = stats
+        self.rm = np.asarray(stats['rm'], float)
+        self.tm = np.asarray(stats['tm'], float)
+        self.up = np.asarray(stats['up'], int)
+        self.dn = np.asarray(stats['dn'], int)
+        self.chance = float(stats['chance'])
+        self.comps = np.asarray(stats['comps'], float)
+        self.mean = np.asarray(stats['mean'], float)
+        self._target_cache = {}
+
+    def project(self, pred):
+        pred = _validated(pred, self.comps.shape[1])
+        return np.asarray(pred @ self.comps.T, dtype=np.float64) - self.mean @ self.comps.T
+
+    def target_data(self, seed):
+        if seed in self._target_cache:
+            return self._target_cache[seed]
+        s = self.stats
+        value = dict(ar=s[f's{seed}_ar'], br=s[f's{seed}_br'], b=s[f's{seed}_b'],
+                     gamma=float(s[f's{seed}_gamma']), bb=np.asarray(s[f's{seed}_bb'], float),
+                     cr=s[f's{seed}_cr'], ct=s[f's{seed}_ct'], i=s[f's{seed}_i'],
+                     j=s[f's{seed}_j'], vb=np.asarray(s[f's{seed}_vb'], float))
+        self._target_cache[seed] = value
+        return value
+
+    def score(self, pred, projected, seed):
+        pred = _validated(pred, self.comps.shape[1])
+        projected = np.asarray(projected)
+        if projected.shape != (len(pred), self.comps.shape[0]) or not np.all(np.isfinite(projected)):
+            raise ValueError("projected shape/finite mismatch")
+        t = dict(self.target_data(seed))
+        t["ar"], t["cr"] = prediction_indices(len(pred), seed)
+        pm = CORE.pseudobulk(np.asarray(pred))
+        delta = pm - self.rm
+        ordering = np.argsort(-delta.astype(float))
+        pu = ordering[:len(self.up)]
+        pd = ordering[-len(self.dn):] if len(self.dn) else np.array([], int)
+        hu = len(np.intersect1d(pu, self.up))
+        hd = len(np.intersect1d(pd, self.dn))
+        overlap = (hu + hd) / (len(self.up) + len(self.dn))
+        des = (overlap - self.chance) / (1 - self.chance)
+        if np.std(delta) < .01 * np.std(self.tm - self.rm):
+            des = 0.
+        dcs = CORE.de_direction(pm[None], self.tm[None], self.rm[None])
+        va = np.empty(len(t['i']))
+        for lo in range(0, len(va), 256):
+            sl = slice(lo, lo + 256)
+            a = pred[np.ix_(t['cr'], t['i'][sl])].astype(float)
+            b = pred[np.ix_(t['cr'], t['j'][sl])].astype(float)
+            va[sl] = np.sqrt(abs(a - b)).mean(0)
+        css = float(np.mean((va - t['vb']) ** 2))
+        a = projected[t['ar']].astype(float)
+        aa = cdist(a, a, 'sqeuclidean')
+        ab = cdist(a, t['b'], 'sqeuclidean')
+        parts = []
+        for index, scale in enumerate((.25, .5, 1, 2, 4)):
+            kaa = np.exp(-t['gamma'] * scale * aa)
+            np.fill_diagonal(kaa, 0)
+            kab = np.exp(-t['gamma'] * scale * ab)
+            parts.append(float(kaa.sum() / (len(a) * (len(a) - 1)) + t['bb'][index] - 2 * kab.mean()))
+        return dict(raw=dict(DES=float(des), DCS=float(dcs), MMD=float(np.mean(parts)), CSS=css),
+                    up_hits=int(hu), down_hits=int(hd),
+                    MMD_components=parts, gene_pair_count=int(len(t['i'])))

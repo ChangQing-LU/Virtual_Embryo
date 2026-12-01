@@ -1,0 +1,22 @@
+{
+  "task": "T2",
+  "mode": "interp",
+  "panel": "official/T2__embryo__val_interp.genes.txt",
+  "target_time": 7.5,
+  "name": "embryo",
+  "times": [
+    7.25,
+    8
+  ],
+  "inputs": {
+    "s0": {
+      "file": "official/E7.25.h5ad",
+      "origin": "official"
+    },
+    "s1": {
+      "file": "official/E8.0.h5ad",
+      "origin": "official"
+    }
+  },
+  "o037_run": "/home/share/huadjyin/home/c-zhaochenyu/result/T2/ztk/runs/t2_matched_20261103_2255/generation/heart_short"
+}

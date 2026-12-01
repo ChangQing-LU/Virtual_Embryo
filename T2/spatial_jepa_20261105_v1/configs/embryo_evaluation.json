@@ -1,0 +1,96 @@
+{
+  "screen": {
+    "name": "embryo",
+    "task": "T2",
+    "board": "T2:embryo:val_interp",
+    "truth_cells": 1024,
+    "reference_cells": 1330,
+    "evaluation_seed": 20261105,
+    "metric_seed": 2718,
+    "scope": "Frozen offline evaluation on released validation stages.",
+    "panel": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/T2__embryo__val_interp.genes.txt",
+    "target": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/p3_20261028/T2/E7.5.h5ad",
+    "reference": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/E7.25.h5ad",
+    "anchors": {
+      "de_score": {
+        "floor": 0.0,
+        "ceiling": 0.8413
+      },
+      "de_direction": {
+        "floor": 0.0,
+        "ceiling": 0.9185
+      },
+      "mmd_u": {
+        "floor": 0.08571,
+        "ceiling": 0.00307
+      },
+      "variogram": {
+        "floor": 0.053533,
+        "ceiling": 0.001264
+      },
+      "d2_shape": {
+        "floor": 0.05306,
+        "ceiling": 0.00268
+      },
+      "occupancy_dice": {
+        "floor": 0.7047,
+        "ceiling": 0.7661
+      },
+      "scale_log_ratio": {
+        "floor": -0.3063,
+        "ceiling": 0.0053
+      },
+      "neighborhood_mmd": {
+        "floor": 0.21105,
+        "ceiling": 0.01128
+      }
+    }
+  },
+  "confirm": {
+    "name": "embryo",
+    "task": "T2",
+    "board": "T2:embryo:val_interp",
+    "truth_cells": 1024,
+    "reference_cells": 1330,
+    "evaluation_seed": 20261119,
+    "metric_seed": 3141,
+    "scope": "Frozen offline evaluation on released validation stages.",
+    "panel": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/T2__embryo__val_interp.genes.txt",
+    "target": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/p3_20261028/T2/E7.5.h5ad",
+    "reference": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/E7.25.h5ad",
+    "anchors": {
+      "de_score": {
+        "floor": 0.0,
+        "ceiling": 0.8413
+      },
+      "de_direction": {
+        "floor": 0.0,
+        "ceiling": 0.9185
+      },
+      "mmd_u": {
+        "floor": 0.08571,
+        "ceiling": 0.00307
+      },
+      "variogram": {
+        "floor": 0.053533,
+        "ceiling": 0.001264
+      },
+      "d2_shape": {
+        "floor": 0.05306,
+        "ceiling": 0.00268
+      },
+      "occupancy_dice": {
+        "floor": 0.7047,
+        "ceiling": 0.7661
+      },
+      "scale_log_ratio": {
+        "floor": -0.3063,
+        "ceiling": 0.0053
+      },
+      "neighborhood_mmd": {
+        "floor": 0.21105,
+        "ceiling": 0.01128
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": "V329_frozen_P1_network_transfer_to_P2T3",
+  "run": "runs/research_v329_p1_to_p2_20261118",
+  "report": "reports/research_v329_p1_to_p2_20261118",
+  "source_report": "reports/research_v328_p1_trainable_generator_20261118",
+  "source_code": "scripts/research_v328_p1_trainable_generator.py",
+  "query_WT": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/E8.75.h5ad",
+  "parent": "runs/research_v324_external_embryo_transfer_20261118/Gata4_V93_EB_all.h5ad",
+  "parent_sha256": "20aacca5f4ca67ced188fcce61b957e08cc1b38d42b31486086b02983a1b671d",
+  "context": "reports/research_v313_gata4_replay_20261116/context/T3_gata4",
+  "device": "cuda:1",
+  "protected_genes": ["Gata4", "Gata5", "Gata6", "Mab21l2", "Ctnnb1"],
+  "arms": ["direct_P1", "query_condition_switch", "parent_response_residual"],
+  "response_pseudocount": 0.1,
+  "response_clip_fold": 4.0,
+  "residual_strength": 0.1,
+  "sampling_seed": 3291801,
+  "promotion": "Both previously selected seeds must improve both KO2 and KO1 over the retained V324 parent. No P2-guided changes to checkpoint, gain, strength, seed, support or formula.",
+  "scope": "Cross-stage and cross-target transfer of a frozen seen-Mab model. No learned Gata4 condition; not evidence of target-specific prediction. Reused local Gata4 development evaluation, not a new blind test."
+}

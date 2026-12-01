@@ -1,0 +1,96 @@
+{
+  "screen": {
+    "name": "heart_extrap",
+    "task": "T2",
+    "board": "T2:heart:val_extrap",
+    "truth_cells": 1024,
+    "reference_cells": 2000,
+    "evaluation_seed": 20261105,
+    "metric_seed": 2718,
+    "scope": "Frozen offline evaluation on released validation stages.",
+    "panel": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/T2__heart__val_extrap.genes.txt",
+    "target": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/p3_20261028/T2/E10.5.h5ad",
+    "reference": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/E9.5.h5ad",
+    "anchors": {
+      "de_score": {
+        "floor": 0.0,
+        "ceiling": 0.942
+      },
+      "de_direction": {
+        "floor": 0.0,
+        "ceiling": 0.9915
+      },
+      "mmd_u": {
+        "floor": 0.02455,
+        "ceiling": 0.00011
+      },
+      "variogram": {
+        "floor": 0.031712,
+        "ceiling": 0.000696
+      },
+      "d2_shape": {
+        "floor": 0.00933,
+        "ceiling": 0.00342
+      },
+      "occupancy_dice": {
+        "floor": 0.7747,
+        "ceiling": 0.9465
+      },
+      "scale_log_ratio": {
+        "floor": -0.268,
+        "ceiling": 0.0074
+      },
+      "neighborhood_mmd": {
+        "floor": 0.07184,
+        "ceiling": 0.0004
+      }
+    }
+  },
+  "confirm": {
+    "name": "heart_extrap",
+    "task": "T2",
+    "board": "T2:heart:val_extrap",
+    "truth_cells": 1024,
+    "reference_cells": 2000,
+    "evaluation_seed": 20261119,
+    "metric_seed": 3141,
+    "scope": "Frozen offline evaluation on released validation stages.",
+    "panel": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/T2__heart__val_extrap.genes.txt",
+    "target": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/p3_20261028/T2/E10.5.h5ad",
+    "reference": "/home/share/huadjyin/home/c-zhaochenyu/datasets/official/E9.5.h5ad",
+    "anchors": {
+      "de_score": {
+        "floor": 0.0,
+        "ceiling": 0.942
+      },
+      "de_direction": {
+        "floor": 0.0,
+        "ceiling": 0.9915
+      },
+      "mmd_u": {
+        "floor": 0.02455,
+        "ceiling": 0.00011
+      },
+      "variogram": {
+        "floor": 0.031712,
+        "ceiling": 0.000696
+      },
+      "d2_shape": {
+        "floor": 0.00933,
+        "ceiling": 0.00342
+      },
+      "occupancy_dice": {
+        "floor": 0.7747,
+        "ceiling": 0.9465
+      },
+      "scale_log_ratio": {
+        "floor": -0.268,
+        "ceiling": 0.0074
+      },
+      "neighborhood_mmd": {
+        "floor": 0.07184,
+        "ceiling": 0.0004
+      }
+    }
+  }
+}

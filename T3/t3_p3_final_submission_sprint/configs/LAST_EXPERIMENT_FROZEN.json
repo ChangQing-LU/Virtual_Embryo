@@ -1,0 +1,83 @@
+{
+  "route": "WT-only censor-aware positive emission; bounded truncated Gaussian vs clipped Gaussian",
+  "frozen_utc": "2026-11-20T16:16:17.734995+00:00",
+  "code_sha256": "cc0064c99ee80081f285f2873f1194cca27df73ae30acaeec1023f48a9661764",
+  "inputs": {
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v328_p1_trainable_generator_20261118/seed3281811/checkpoint_6000.npz": {
+      "sha256": "7b67fc5dde6a3f37b75209e9cc0e92b6b8c31c5af63e17250f74d95d6a1c9a5f",
+      "role": "checkpoint"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v328_p1_trainable_generator_20261118/seed3281811/representation.npz": {
+      "sha256": "d9b483dbe7a5c41d28cc8b535b9dbf5cf2a55fac4d3d7b589dc7ec90c6a227ed",
+      "role": "representation"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v329_p1_to_p2_20261118/seed3281811_inference.npz": {
+      "sha256": "e832aa12cdb9cb143eb4b62eb5008e64a3b6b2fc758a89ce39c270d094e4d503",
+      "role": "wtcache"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v329_p1_to_p2_20261118/query_carrier.npz": {
+      "sha256": "6dd204b4d234e77f249257f8ed01ae54a4478ab517c713704da30f7a8984ad3b",
+      "role": "carrier"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v328_p1_trainable_generator_20261118/train.npz": {
+      "sha256": "efb201b77e0bac7ce64e49ba0a7834ce6ca99f1b5fc7e36f6e417aa289c56faf",
+      "role": "train"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v328_p1_trainable_generator_20261118/validation.npz": {
+      "sha256": "724189ac2602cd7321b61c61d9ca08c6126ea5e9e77e1c8eaf8d8f42a5d7a00b",
+      "role": "validation"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v328_p1_trainable_generator_20261118/seed3281812/checkpoint_6000.npz": {
+      "sha256": "943e61dc2e7603147ba694fb0be5c06127713cc2c06316d89d3768c8c180d1d8",
+      "role": "checkpoint"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v328_p1_trainable_generator_20261118/seed3281812/representation.npz": {
+      "sha256": "d9b483dbe7a5c41d28cc8b535b9dbf5cf2a55fac4d3d7b589dc7ec90c6a227ed",
+      "role": "representation"
+    },
+    "/home/share/huadjyin/home/c-zhaochenyu/arginine/ctrltrans/runs/research_v329_p1_to_p2_20261118/seed3281812_inference.npz": {
+      "sha256": "a0449a4f0b827cd4e824c60576fc3c10ed705c04ed89460b37d0b47f9c4a6f76",
+      "role": "wtcache"
+    }
+  },
+  "seeds": [
+    3281811,
+    3281812
+  ],
+  "fit_cells": 2048,
+  "validation_cells": 512,
+  "stage_query_cells": 768,
+  "quantile_nodes": 64,
+  "positive_lower": 0.01,
+  "positive_upper": 12.0,
+  "scale_bounds": [
+    0.25,
+    4.0
+  ],
+  "estimator": "One global positive residual scale per frozen teacher, truncated Gaussian maximum likelihood on P1 WT train only",
+  "primary": "cell-conditional full-hurdle quantile CRPS, lower better; WT reconstruction proxy, NOT DES/DCS or unseen-target validation",
+  "arms": [
+    "B1_clipped",
+    "main_truncated",
+    "ablation_same_scale_clipped",
+    "negative_gene_permuted_sigma",
+    "train_state_empirical"
+  ],
+  "gate": {
+    "required_primary_relative_gain": 0.01,
+    "all_seeds_and_domains": true,
+    "mean_bias_MSE_ratio_max": 1.02,
+    "must_beat_train_state_empirical": true,
+    "must_beat_ablation": true,
+    "distribution_mean_not_target_response": true
+  },
+  "calibration_after_held_evaluation": false,
+  "no_P2_or_KO_members": true,
+  "no_candidate_if_source_gate_fails": true,
+  "boundaries": [
+    "P1 source WT validation historically consumed/checkpoint selection; not pristine blinded replication",
+    "E8.75 query WT reconstruction conditions on observed WT input; not Ctnnb1 biology or cell-state causal response",
+    "Source train normalization and representation inherited; no new normalization or state identification",
+    "If target-agnostic shape wins WT gate, P3 content and team approval still separate"
+  ]
+}

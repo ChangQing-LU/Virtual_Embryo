@@ -1,0 +1,22 @@
+{
+  "experiment": "V330_WT_coupled_transport_of_trained_neural_response",
+  "run": "runs/research_v330_neural_ot_20261118",
+  "report": "reports/research_v330_neural_ot_20261118",
+  "source_report": "reports/research_v328_p1_trainable_generator_20261118",
+  "source_train": "runs/research_v328_p1_trainable_generator_20261118/train.npz",
+  "query_package": "runs/research_v329_p1_to_p2_20261118/query_carrier.npz",
+  "previous_report": "reports/research_v329_p1_to_p2_20261118",
+  "context": "reports/research_v313_gata4_replay_20261116/context/T3_gata4",
+  "device": "cuda:1",
+  "anchors_per_state": 16,
+  "anchor_seed": 3301801,
+  "wrong_response_seed": 3301802,
+  "cost_scale": "median of all strictly positive squared source-frozen PCA32 cross-domain distances",
+  "entropy": 0.05,
+  "marginal_penalty": 1.0,
+  "ot_max_iter": 2000,
+  "ot_tolerance": 1e-8,
+  "arms": ["balanced_response", "unbalanced_response", "wrong_unbalanced_response", "uniform_response", "WT_decoder_raw", "WT_decoder_gain_matched"],
+  "promotion_gate": "A transported arm must improve both KO2 and KO1 for BOTH frozen seeds over their own V329 baseline and uniform-response control; UOT must also beat its matched wrong-response control. No post-evaluation parameter changes.",
+  "scope": "One known Mab-trained conditional network, frozen cross-stage/cross-target transfer to reused P2 Gata4 development cohorts. No learned Gata4 condition, no independent study or embryo validation."
+}

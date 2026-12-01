@@ -1,0 +1,22 @@
+{
+  "task": "T2",
+  "mode": "extrap",
+  "panel": "official/T2__heart__val_extrap.genes.txt",
+  "target_time": 10.5,
+  "name": "heart_extrap",
+  "times": [
+    8.75,
+    9.5
+  ],
+  "inputs": {
+    "s0": {
+      "file": "official/E8.75.h5ad",
+      "origin": "official"
+    },
+    "s1": {
+      "file": "official/E9.5.h5ad",
+      "origin": "official"
+    }
+  },
+  "o037_run": "/home/share/huadjyin/home/c-zhaochenyu/result/T2/ztk/runs/t2_matched_20261103_2255/generation/heart_short"
+}

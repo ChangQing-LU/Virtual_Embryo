@@ -1,0 +1,19 @@
+{
+  "scope": "EXPLORATORY_ONLY",
+  "frozen_before_generation": true,
+  "origin": 10.5,
+  "past": 9.5,
+  "target": 12.5,
+  "fit": "Exact V7 source-only D3 algorithm, zero drift, no horizon retuning",
+  "rank_extension": "Same V7 supported-only parent rank; H4 frozen endpoint parameters only; no transplantation of H2_ALPHA_L1",
+  "B1_caveat": "H3 ranks neutral; source-composition signal is development evidence only",
+  "combined": "Do not generate B1_D3 if H3 adds only closure or lacks gain over strongest baseline",
+  "sources": "official9.5,10.5; frozenH4B1 legal14.5prior parameter only",
+  "perturbation": {
+    "selected_gene_linear_multiplier_noise_SD": 0.01,
+    "seed": 884,
+    "restore_selected_panel_mass": true
+  },
+  "official_calls": 0,
+  "hidden_truth_read": false
+}

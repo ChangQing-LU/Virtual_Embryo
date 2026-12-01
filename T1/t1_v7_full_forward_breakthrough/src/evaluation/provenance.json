@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "heldout.py": {
+      "V4": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_gene_direction_breakthrough_v4/src/heldout.py",
+      "V5": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/src/heldout.py",
+      "sha256": "2e3559b8b9a7b2877da06724883ed83bb7f294a0f475130c565c349a1e92e1d7",
+      "byte_identical": true
+    },
+    "metric_snapshot.py": {
+      "path": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_round1/t1exec/metric_snapshot.py",
+      "sha256": "81b2741f7960a1ce69a15f043029b915d0a3981b1379ca82356b792988e79d0f"
+    }
+  },
+  "caches": {
+    "H1_S1": {
+      "stats_sha256": "ce0d6d54f6e53e70d588ee201ba53de575b04cc4393d2ffa3a1d606dd23e855c",
+      "seal_sha256": "91311efebbc1228beffea5500471e3d8d694ce62e92b6aa230aa617968562b0d",
+      "cache": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/evidence/holdout_cache/H1_S1",
+      "V4_V5_byte_identical": true
+    },
+    "H1_S2": {
+      "stats_sha256": "ec5b8e16c7acb8bae7428afb154684292534d6303591660489b53d86cae3031e",
+      "seal_sha256": "1d98958605ab201348b54db4005267e7d752535d8f0f7b8d714bd6982990bb66",
+      "cache": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/evidence/holdout_cache/H1_S2",
+      "V4_V5_byte_identical": true
+    },
+    "H2_S1": {
+      "stats_sha256": "bc4175d6d5ba593437251e6ebd516817debc3c10230a9bfd9fe225f914de55da",
+      "seal_sha256": "26470c8aba8f0e2201bc848e5b8c292d49331f5e33c6519eb9a5a864fb6231d8",
+      "cache": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/evidence/holdout_cache/H2_S1",
+      "V4_V5_byte_identical": true
+    },
+    "H2_S2": {
+      "stats_sha256": "47cf1808d52db9ae5c376e6b5662e3a8cc615667619ef357c0d10886306792e4",
+      "seal_sha256": "b7f1060aec62c490d0addbecc6f9125654b2b0a4e6be6967ba2d104cc7429b7b",
+      "cache": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/evidence/holdout_cache/H2_S2",
+      "V4_V5_byte_identical": true
+    },
+    "H3_S1": {
+      "stats_sha256": "1b0a68155a65fce8f88d971dd925d83db2752e60e48024b3b2280a8cf2ffa12d",
+      "seal_sha256": "08fd065d5e7c88b6bf9976860c2f2fa2744751915dabab4431a1fb235d455a3b",
+      "cache": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/evidence/holdout_cache/H3_S1",
+      "V4_V5_byte_identical": true
+    },
+    "H3_S2": {
+      "stats_sha256": "5e688900b49a282ed7e24f882463f349df448965e2e5d58a8e5ffafa9262b55d",
+      "seal_sha256": "3a6e48fc8870fee41f4188b38649cf92f83bb646216f297d46016c527ac8eec5",
+      "cache": "/home/share/huadjyin/home/c-zhaochenyu/yulu/t1_lineage_dynamics_breakthrough_v5/evidence/holdout_cache/H3_S2",
+      "V4_V5_byte_identical": true
+    }
+  }
+}

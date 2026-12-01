@@ -1,0 +1,86 @@
+{
+  "protocol": "V10_SOURCE_FROZEN_1",
+  "official_submissions": 0,
+  "hidden_E12_5_reads": 0,
+  "candidates": [
+    "BASE",
+    "HIERARCHICAL",
+    "SUPPORT_AWARE",
+    "STRATIFIED",
+    "COVERAGE",
+    "MODULE_SELECT",
+    "MODULE_VAR",
+    "BLOCK_COV",
+    "SHUFFLED_MODULE",
+    "SHUFFLED_STATE",
+    "ABUNDANCE_ONLY",
+    "NO_D3_COV"
+  ],
+  "schedule": "H2 generation frozen before H2 scoring; same selector definitions transfer unchanged to H1/H3; H4 new candidates only after historical results",
+  "source_only_selection": {
+    "PCA_features": 6000,
+    "PCA_rank": 16,
+    "PCA_train_cells": 1536,
+    "RFF_features": 48,
+    "kmeans_max_clusters": 16,
+    "seeds": [
+      217,
+      310,
+      391
+    ]
+  },
+  "modules": {
+    "count": 8,
+    "rank_per_block": 2,
+    "origin_past_min_cells": 64,
+    "extra_panel": "outside frozen D3 2000 features",
+    "transport_bounds": [
+      0.85,
+      1.18
+    ],
+    "sd_bounds": [
+      0.9,
+      1.11
+    ],
+    "strength": 0.25
+  },
+  "hierarchy": {
+    "alpha_strength": "frozen champion unchanged",
+    "fine_trend_strength": 0.5,
+    "parent_totals": "preserved",
+    "pseudocount": 8,
+    "minimum_source_pair": [
+      24,
+      48
+    ]
+  },
+  "fixed_evaluation": {
+    "splits": [
+      "S1",
+      "S2"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "MMD_cells": 2000,
+    "CSS_cells": 1500,
+    "CSS_pairs": 20000,
+    "CSS_p": 0.5
+  },
+  "decision": {
+    "promotion": "No candidate can replace official champion without authorized official review; no new official tests in this run",
+    "research_gate": "All paired cells: DES>=baseline, DCS>=baseline, MMD<=baseline, CSS<=baseline (numerical tolerance1e-12); at least one strict distribution gain. Technical cells are not independent biology.",
+    "exploratory": "Best distribution tradeoff may be retained with full worst-case metrics and explicit failed strict gate; no claim E12.5 improvement",
+    "combination": "only if two different mechanisms independently pass historical directional+distribution protection; otherwise NOT_RUN",
+    "OT": "only if representative selectors improve MMD/CSS without average DES/DCS harm; compare fixed source-only prototype Sinkhorn against simple selectors"
+  },
+  "leakage": "Generation does not import evaluator; H2 origin9.5, past8.5; H1/H3 origin8.5 no official past; H4 origin10.5,past9.5. E10.5 evaluation caches used only after H2 generation.",
+  "independence": "No verified embryo IDs in early official source; technical splits/seeds not independent donor validation",
+  "storage": {
+    "physical": "/var/tmp/bioelpis_T1_V10_ALPHA_D3_80_SPRINT_20261123",
+    "workspace_link": "/var/tmp/bioelpis_T1_V10_ALPHA_D3_80_SPRINT_20261123",
+    "disk_reserve_GiB": 10
+  }
+}
